@@ -1,0 +1,32 @@
+module StringModule {
+
+    interface StringOperations {
+
+        string reverseString(in string str);
+
+        string upperString(in string str);
+    };
+}
+
+/*
+========================================
+EXPLANATION
+========================================
+
+module StringModule
+-> Creates a package/module name.
+
+interface StringOperations
+-> Declares methods that client can call remotely.
+
+reverseString()
+-> Method for reversing a string.
+
+upperString()
+-> Method for converting string to uppercase.
+
+'in' keyword
+-> Means client sends input to server.
+
+This file is used by CORBA to generate helper classes automatically.
+*/
